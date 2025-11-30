@@ -1,0 +1,7 @@
+{
+  "name": "Equipment Analyzer and NPD_20251030_1706",
+  "description": "An application that generates comprehensive multi-tab technical reports for any gadget, module, electrical/electronic equipment, or mechanical/industrial machine using AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
